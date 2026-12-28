@@ -79,4 +79,4 @@ AI 会出错，而且错的时候也很自信：
 ## 课后练习
 
 1. 写下一个你最想做的 App，第 39 课用得上。
-2. 有问题可以在本仓库的 [Discussions](https://github.com/kxbuild/flutter-ios-on-windows/discussions) 里提。
+2. 有问题可以在本仓库的 [Discussions](https://github.com/ikxapp/flutter-ios-on-windows/discussions) 里提。

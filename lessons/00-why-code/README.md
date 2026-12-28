@@ -79,4 +79,4 @@ How it works:
 ## Exercises
 
 1. Write down an app you'd love to build. You'll use it in lesson 39.
-2. Questions are welcome in this repo's [Discussions](https://github.com/kxbuild/flutter-ios-on-windows/discussions).
+2. Questions are welcome in this repo's [Discussions](https://github.com/ikxapp/flutter-ios-on-windows/discussions).

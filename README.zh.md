@@ -28,7 +28,7 @@ English: [README.md](README.md)
 可以。全部代码和文档都在公有领域（The Unlicense），复制、修改、商用都不需要署名。
 
 **有问题去哪儿问？**
-在本仓库的 [Discussions](https://github.com/kxbuild/flutter-ios-on-windows/discussions) 里提问或晒成果（话题 `#Flutter打卡`）；代码有错请提 [Issue](https://github.com/kxbuild/flutter-ios-on-windows/issues)。
+在本仓库的 [Discussions](https://github.com/ikxapp/flutter-ios-on-windows/discussions) 里提问或晒成果（话题 `#Flutter打卡`）；代码有错请提 [Issue](https://github.com/ikxapp/flutter-ios-on-windows/issues)。
 
 ## 怎么用
 

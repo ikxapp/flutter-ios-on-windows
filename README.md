@@ -28,7 +28,7 @@ Yes. Lesson 00 covers why learning to code still matters with AI; lesson 01 gets
 Yes. All code and text are in the public domain (The Unlicense): copy, change and use them for anything, no attribution needed.
 
 **Where do I ask questions?**
-In this repo's [Discussions](https://github.com/kxbuild/flutter-ios-on-windows/discussions) (share your progress with `#FlutterDaily` too). Found a bug in the code? Open an [Issue](https://github.com/kxbuild/flutter-ios-on-windows/issues).
+In this repo's [Discussions](https://github.com/ikxapp/flutter-ios-on-windows/discussions) (share your progress with `#FlutterDaily` too). Found a bug in the code? Open an [Issue](https://github.com/ikxapp/flutter-ios-on-windows/issues).
 
 ## How to use
 
