@@ -84,6 +84,7 @@ To open a lesson's `start/` or `final/`: open the folder in VS Code, connect you
 | 23 | [Dart basics: async programming](lessons/23-dart-async/README.md) | [Bilibili](https://www.bilibili.com/video/BV1sEmXzoEzN) · [YouTube](https://youtu.be/2ay7eVG6QII) | [start](lessons/23-dart-async/start) · [final](lessons/23-dart-async/final) |
 | 24 | [Saving habits locally](lessons/24-local-storage/README.md) | [Bilibili](https://www.bilibili.com/video/BV1d4Uaz9Eag) · [YouTube](https://youtu.be/VXK5y5ahLTQ) | [start](lessons/24-local-storage/start) · [final](lessons/24-local-storage/final) |
 | 25 | [Networking: quote of the day](lessons/25-networking/README.md) | [Bilibili](https://www.bilibili.com/video/BV1592nzSE6d) · [YouTube](https://youtu.be/X8XR66mESBA) | [start](lessons/25-networking/start) · [final](lessons/25-networking/final) |
+| 26 | [Loading and error states](lessons/26-loading-errors/README.md) | [Bilibili](https://www.bilibili.com/video/BV1Cx2NzXEhK) · [YouTube](https://youtu.be/nh5T9rEppN8) | [start](lessons/26-loading-errors/start) · [final](lessons/26-loading-errors/final) |
 <!-- /lessons -->
 
 ## License

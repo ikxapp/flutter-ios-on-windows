@@ -84,6 +84,7 @@ English: [README.md](README.md)
 | 23 | [Dart：异步编程](lessons/23-dart-async/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1sEmXzoEzN) · [YouTube](https://youtu.be/2ay7eVG6QII) | [start](lessons/23-dart-async/start) · [final](lessons/23-dart-async/final) |
 | 24 | [本地保存数据](lessons/24-local-storage/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1d4Uaz9Eag) · [YouTube](https://youtu.be/VXK5y5ahLTQ) | [start](lessons/24-local-storage/start) · [final](lessons/24-local-storage/final) |
 | 25 | [网络请求：每日一句](lessons/25-networking/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1592nzSE6d) · [YouTube](https://youtu.be/X8XR66mESBA) | [start](lessons/25-networking/start) · [final](lessons/25-networking/final) |
+| 26 | [加载中与出错状态](lessons/26-loading-errors/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1Cx2NzXEhK) · [YouTube](https://youtu.be/nh5T9rEppN8) | [start](lessons/26-loading-errors/start) · [final](lessons/26-loading-errors/final) |
 <!-- /lessons -->
 
 ## 许可
