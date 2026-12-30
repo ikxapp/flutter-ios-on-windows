@@ -86,6 +86,7 @@ To open a lesson's `start/` or `final/`: open the folder in VS Code, connect you
 | 25 | [Networking: quote of the day](lessons/25-networking/README.md) | [Bilibili](https://www.bilibili.com/video/BV1592nzSE6d) · [YouTube](https://youtu.be/X8XR66mESBA) | [start](lessons/25-networking/start) · [final](lessons/25-networking/final) |
 | 26 | [Loading and error states](lessons/26-loading-errors/README.md) | [Bilibili](https://www.bilibili.com/video/BV1Cx2NzXEhK) · [YouTube](https://youtu.be/nh5T9rEppN8) | [start](lessons/26-loading-errors/start) · [final](lessons/26-loading-errors/final) |
 | 27 | [Implicit animations](lessons/27-animations/README.md) | [Bilibili](https://www.bilibili.com/video/BV1782yzWE9D) · [YouTube](https://youtu.be/jOtPzVSfpQA) | [start](lessons/27-animations/start) · [final](lessons/27-animations/final) |
+| 28 | [Drawing a check-in calendar](lessons/28-calendar/README.md) | [Bilibili](https://www.bilibili.com/video/BV1SN2yz6ER8) · [YouTube](https://youtu.be/n10kjM_fN1w) | [start](lessons/28-calendar/start) · [final](lessons/28-calendar/final) |
 <!-- /lessons -->
 
 ## License

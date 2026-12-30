@@ -86,6 +86,7 @@ English: [README.md](README.md)
 | 25 | [网络请求：每日一句](lessons/25-networking/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1592nzSE6d) · [YouTube](https://youtu.be/X8XR66mESBA) | [start](lessons/25-networking/start) · [final](lessons/25-networking/final) |
 | 26 | [加载中与出错状态](lessons/26-loading-errors/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1Cx2NzXEhK) · [YouTube](https://youtu.be/nh5T9rEppN8) | [start](lessons/26-loading-errors/start) · [final](lessons/26-loading-errors/final) |
 | 27 | [隐式动画](lessons/27-animations/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1782yzWE9D) · [YouTube](https://youtu.be/jOtPzVSfpQA) | [start](lessons/27-animations/start) · [final](lessons/27-animations/final) |
+| 28 | [画一个打卡日历](lessons/28-calendar/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1SN2yz6ER8) · [YouTube](https://youtu.be/n10kjM_fN1w) | [start](lessons/28-calendar/start) · [final](lessons/28-calendar/final) |
 <!-- /lessons -->
 
 ## 许可

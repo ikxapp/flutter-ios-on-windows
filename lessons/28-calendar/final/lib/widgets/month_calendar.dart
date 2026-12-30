@@ -1,0 +1,61 @@
+import 'package:flutter/material.dart';
+
+import '../models/habit.dart';
+
+/// The days of [month], a week per row from Monday, checked-in days filled.
+class MonthCalendar extends StatelessWidget {
+  const MonthCalendar({super.key, required this.habit, required this.month});
+
+  final Habit habit;
+  final DateTime month;
+
+  @override
+  Widget build(BuildContext context) {
+    final colors = Theme.of(context).colorScheme;
+    final days = DateUtils.getDaysInMonth(month.year, month.month);
+    // DateTime.weekday is 1 for Monday, so a month starting on Monday
+    // needs no empty cells before day 1.
+    final offset = DateTime(month.year, month.month).weekday - 1;
+    final today = DateTime.now();
+    return Column(
+      children: [
+        Row(
+          children: [
+            for (final name in ['M', 'T', 'W', 'T', 'F', 'S', 'S'])
+              Expanded(child: Center(child: Text(name))),
+          ],
+        ),
+        const SizedBox(height: 8),
+        GridView.builder(
+          shrinkWrap: true,
+          physics: const NeverScrollableScrollPhysics(),
+          gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
+            crossAxisCount: 7,
+            mainAxisSpacing: 4,
+            crossAxisSpacing: 4,
+          ),
+          itemCount: offset + days,
+          itemBuilder: (context, index) {
+            if (index < offset) return const SizedBox.shrink();
+            final day = DateTime(month.year, month.month, index - offset + 1);
+            final done = habit.isDoneOn(day);
+            return Container(
+              alignment: Alignment.center,
+              decoration: BoxDecoration(
+                color: done ? colors.primary : Colors.white,
+                shape: BoxShape.circle,
+                border: DateUtils.isSameDay(day, today)
+                    ? Border.all(color: colors.primary, width: 2)
+                    : null,
+              ),
+              child: Text(
+                '${day.day}',
+                style: TextStyle(color: done ? colors.onPrimary : null),
+              ),
+            );
+          },
+        ),
+      ],
+    );
+  }
+}
