@@ -87,6 +87,8 @@ English: [README.md](README.md)
 | 26 | [加载中与出错状态](lessons/26-loading-errors/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1Cx2NzXEhK) · [YouTube](https://youtu.be/nh5T9rEppN8) | [start](lessons/26-loading-errors/start) · [final](lessons/26-loading-errors/final) |
 | 27 | [隐式动画](lessons/27-animations/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1782yzWE9D) · [YouTube](https://youtu.be/jOtPzVSfpQA) | [start](lessons/27-animations/start) · [final](lessons/27-animations/final) |
 | 28 | [画一个打卡日历](lessons/28-calendar/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1SN2yz6ER8) · [YouTube](https://youtu.be/n10kjM_fN1w) | [start](lessons/28-calendar/start) · [final](lessons/28-calendar/final) |
+| 29 | [深色模式与屏幕适配](lessons/29-dark-mode/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1c121zAEqE) · [YouTube](https://youtu.be/SyTu3QHQjzE) | [start](lessons/29-dark-mode/start) · [final](lessons/29-dark-mode/final) |
+| 30 | [断点调试与排错](lessons/30-debugging/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1zU21zFEBi) · [YouTube](https://youtu.be/71bREUFwt_g) | [start](lessons/30-debugging/start) · [final](lessons/30-debugging/final) |
 <!-- /lessons -->
 
 ## 许可

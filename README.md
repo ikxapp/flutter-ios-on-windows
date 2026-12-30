@@ -87,6 +87,8 @@ To open a lesson's `start/` or `final/`: open the folder in VS Code, connect you
 | 26 | [Loading and error states](lessons/26-loading-errors/README.md) | [Bilibili](https://www.bilibili.com/video/BV1Cx2NzXEhK) · [YouTube](https://youtu.be/nh5T9rEppN8) | [start](lessons/26-loading-errors/start) · [final](lessons/26-loading-errors/final) |
 | 27 | [Implicit animations](lessons/27-animations/README.md) | [Bilibili](https://www.bilibili.com/video/BV1782yzWE9D) · [YouTube](https://youtu.be/jOtPzVSfpQA) | [start](lessons/27-animations/start) · [final](lessons/27-animations/final) |
 | 28 | [Drawing a check-in calendar](lessons/28-calendar/README.md) | [Bilibili](https://www.bilibili.com/video/BV1SN2yz6ER8) · [YouTube](https://youtu.be/n10kjM_fN1w) | [start](lessons/28-calendar/start) · [final](lessons/28-calendar/final) |
+| 29 | [Dark mode and adaptive layout](lessons/29-dark-mode/README.md) | [Bilibili](https://www.bilibili.com/video/BV1c121zAEqE) · [YouTube](https://youtu.be/SyTu3QHQjzE) | [start](lessons/29-dark-mode/start) · [final](lessons/29-dark-mode/final) |
+| 30 | [Debugging with breakpoints](lessons/30-debugging/README.md) | [Bilibili](https://www.bilibili.com/video/BV1zU21zFEBi) · [YouTube](https://youtu.be/71bREUFwt_g) | [start](lessons/30-debugging/start) · [final](lessons/30-debugging/final) |
 <!-- /lessons -->
 
 ## License
