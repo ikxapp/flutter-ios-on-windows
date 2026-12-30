@@ -28,7 +28,7 @@ English: [README.md](README.md)
 可以。全部代码和文档都在公有领域（The Unlicense），复制、修改、商用都不需要署名。
 
 **有问题去哪儿问？**
-在本仓库的 [Discussions](https://github.com/ikxapp/flutter-ios-on-windows/discussions) 里提问或晒成果（话题 `#Flutter打卡`）；代码有错请提 [Issue](https://github.com/ikxapp/flutter-ios-on-windows/issues)。
+在本仓库的 [Discussions](https://github.com/ikxapp/flutter-ios-on-windows/discussions) 里提问或晒成果（话题 `#Flutter打卡`）；代码有错请提 [Issue](https://github.com/kxbuild/flutter-ios-on-windows/issues)。
 
 ## 怎么用
 
@@ -85,6 +85,7 @@ English: [README.md](README.md)
 | 24 | [本地保存数据](lessons/24-local-storage/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1d4Uaz9Eag) · [YouTube](https://youtu.be/VXK5y5ahLTQ) | [start](lessons/24-local-storage/start) · [final](lessons/24-local-storage/final) |
 | 25 | [网络请求：每日一句](lessons/25-networking/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1592nzSE6d) · [YouTube](https://youtu.be/X8XR66mESBA) | [start](lessons/25-networking/start) · [final](lessons/25-networking/final) |
 | 26 | [加载中与出错状态](lessons/26-loading-errors/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1Cx2NzXEhK) · [YouTube](https://youtu.be/nh5T9rEppN8) | [start](lessons/26-loading-errors/start) · [final](lessons/26-loading-errors/final) |
+| 27 | [隐式动画](lessons/27-animations/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1782yzWE9D) · [YouTube](https://youtu.be/jOtPzVSfpQA) | [start](lessons/27-animations/start) · [final](lessons/27-animations/final) |
 <!-- /lessons -->
 
 ## 许可

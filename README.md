@@ -28,7 +28,7 @@ Yes. Lesson 00 covers why learning to code still matters with AI; lesson 01 gets
 Yes. All code and text are in the public domain (The Unlicense): copy, change and use them for anything, no attribution needed.
 
 **Where do I ask questions?**
-In this repo's [Discussions](https://github.com/ikxapp/flutter-ios-on-windows/discussions) (share your progress with `#FlutterDaily` too). Found a bug in the code? Open an [Issue](https://github.com/ikxapp/flutter-ios-on-windows/issues).
+In this repo's [Discussions](https://github.com/ikxapp/flutter-ios-on-windows/discussions) (share your progress with `#FlutterDaily` too). Found a bug in the code? Open an [Issue](https://github.com/kxbuild/flutter-ios-on-windows/issues).
 
 ## How to use
 
@@ -85,6 +85,7 @@ To open a lesson's `start/` or `final/`: open the folder in VS Code, connect you
 | 24 | [Saving habits locally](lessons/24-local-storage/README.md) | [Bilibili](https://www.bilibili.com/video/BV1d4Uaz9Eag) · [YouTube](https://youtu.be/VXK5y5ahLTQ) | [start](lessons/24-local-storage/start) · [final](lessons/24-local-storage/final) |
 | 25 | [Networking: quote of the day](lessons/25-networking/README.md) | [Bilibili](https://www.bilibili.com/video/BV1592nzSE6d) · [YouTube](https://youtu.be/X8XR66mESBA) | [start](lessons/25-networking/start) · [final](lessons/25-networking/final) |
 | 26 | [Loading and error states](lessons/26-loading-errors/README.md) | [Bilibili](https://www.bilibili.com/video/BV1Cx2NzXEhK) · [YouTube](https://youtu.be/nh5T9rEppN8) | [start](lessons/26-loading-errors/start) · [final](lessons/26-loading-errors/final) |
+| 27 | [Implicit animations](lessons/27-animations/README.md) | [Bilibili](https://www.bilibili.com/video/BV1782yzWE9D) · [YouTube](https://youtu.be/jOtPzVSfpQA) | [start](lessons/27-animations/start) · [final](lessons/27-animations/final) |
 <!-- /lessons -->
 
 ## License
