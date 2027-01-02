@@ -89,6 +89,12 @@ English: [README.md](README.md)
 | 28 | [画一个打卡日历](lessons/28-calendar/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1SN2yz6ER8) · [YouTube](https://youtu.be/n10kjM_fN1w) | [start](lessons/28-calendar/start) · [final](lessons/28-calendar/final) |
 | 29 | [深色模式与屏幕适配](lessons/29-dark-mode/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1c121zAEqE) · [YouTube](https://youtu.be/SyTu3QHQjzE) | [start](lessons/29-dark-mode/start) · [final](lessons/29-dark-mode/final) |
 | 30 | [断点调试与排错](lessons/30-debugging/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1zU21zFEBi) · [YouTube](https://youtu.be/71bREUFwt_g) | [start](lessons/30-debugging/start) · [final](lessons/30-debugging/final) |
+
+### 实战
+
+| # | 课程 | 视频 | 代码 |
+|---|---|---|---|
+| 31 | [每日提醒通知](lessons/31-notifications/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1p2mgzBELp) · [YouTube](https://youtu.be/DL5PpDz_334) | [start](lessons/31-notifications/start) · [final](lessons/31-notifications/final) |
 <!-- /lessons -->
 
 ## 许可

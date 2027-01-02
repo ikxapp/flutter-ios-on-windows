@@ -89,6 +89,12 @@ To open a lesson's `start/` or `final/`: open the folder in VS Code, connect you
 | 28 | [Drawing a check-in calendar](lessons/28-calendar/README.md) | [Bilibili](https://www.bilibili.com/video/BV1SN2yz6ER8) · [YouTube](https://youtu.be/n10kjM_fN1w) | [start](lessons/28-calendar/start) · [final](lessons/28-calendar/final) |
 | 29 | [Dark mode and adaptive layout](lessons/29-dark-mode/README.md) | [Bilibili](https://www.bilibili.com/video/BV1c121zAEqE) · [YouTube](https://youtu.be/SyTu3QHQjzE) | [start](lessons/29-dark-mode/start) · [final](lessons/29-dark-mode/final) |
 | 30 | [Debugging with breakpoints](lessons/30-debugging/README.md) | [Bilibili](https://www.bilibili.com/video/BV1zU21zFEBi) · [YouTube](https://youtu.be/71bREUFwt_g) | [start](lessons/30-debugging/start) · [final](lessons/30-debugging/final) |
+
+### Project
+
+| # | Lesson | Video | Code |
+|---|---|---|---|
+| 31 | [Daily reminder notifications](lessons/31-notifications/README.md) | [Bilibili](https://www.bilibili.com/video/BV1p2mgzBELp) · [YouTube](https://youtu.be/DL5PpDz_334) | [start](lessons/31-notifications/start) · [final](lessons/31-notifications/final) |
 <!-- /lessons -->
 
 ## License
