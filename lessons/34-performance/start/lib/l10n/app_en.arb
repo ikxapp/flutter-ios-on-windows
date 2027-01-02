@@ -1,0 +1,37 @@
+{
+  "@@locale": "en",
+  "settings": "Settings",
+  "addHabit": "Add habit",
+  "noHabits": "No habits yet",
+  "noHabitsHint": "Tap + to add your first habit.",
+  "today": "Today",
+  "doneOfTotal": "{done} of {total} done",
+  "@doneOfTotal": {
+    "placeholders": {
+      "done": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+  "checkIn": "Check in",
+  "streak": "{count, plural, =0{Start today} =1{1 day streak} other{{count} day streak}}",
+  "@streak": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "newHabit": "New habit",
+  "editHabit": "Edit habit",
+  "name": "Name",
+  "nameHint": "e.g. Drink water",
+  "nameRequired": "Please enter a name",
+  "icon": "Icon",
+  "save": "Save",
+  "edit": "Edit",
+  "thisMonth": "This month",
+  "quoteFailed": "Couldn't load today's quote.",
+  "retry": "Retry",
+  "dailyReminder": "Daily reminder",
+  "dailyReminderHint": "A notification to check in",
+  "reminderTime": "Reminder time",
+  "notificationsDenied": "Turn on notifications for HabitDaily in Settings."
+}
