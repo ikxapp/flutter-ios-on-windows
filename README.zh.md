@@ -95,6 +95,7 @@ English: [README.md](README.md)
 | # | 课程 | 视频 | 代码 |
 |---|---|---|---|
 | 31 | [每日提醒通知](lessons/31-notifications/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1p2mgzBELp) · [YouTube](https://youtu.be/DL5PpDz_334) | [start](lessons/31-notifications/start) · [final](lessons/31-notifications/final) |
+| 32 | [中英双语界面](lessons/32-localization/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1oZmgzFESE) · [YouTube](https://youtu.be/Nd07uTbUkLs) | [start](lessons/32-localization/start) · [final](lessons/32-localization/final) |
 <!-- /lessons -->
 
 ## 许可
