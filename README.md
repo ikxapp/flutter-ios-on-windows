@@ -96,6 +96,7 @@ To open a lesson's `start/` or `final/`: open the folder in VS Code, connect you
 |---|---|---|---|
 | 31 | [Daily reminder notifications](lessons/31-notifications/README.md) | [Bilibili](https://www.bilibili.com/video/BV1p2mgzBELp) · [YouTube](https://youtu.be/DL5PpDz_334) | [start](lessons/31-notifications/start) · [final](lessons/31-notifications/final) |
 | 32 | [Localizing to English and Chinese](lessons/32-localization/README.md) | [Bilibili](https://www.bilibili.com/video/BV1oZmgzFESE) · [YouTube](https://youtu.be/Nd07uTbUkLs) | [start](lessons/32-localization/start) · [final](lessons/32-localization/final) |
+| 33 | [Unit and widget tests](lessons/33-testing/README.md) | [Bilibili](https://www.bilibili.com/video/BV1SEmVzWEEX) · [YouTube](https://youtu.be/etZr3kqHPas) | [start](lessons/33-testing/start) · [final](lessons/33-testing/final) |
 <!-- /lessons -->
 
 ## License
